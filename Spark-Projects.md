@@ -10,8 +10,10 @@
 My role - As an Scala & Spark developer, I wrote modules to parse data coming from web server. Generating spark configuration & arguments to run the query. Pushing information & content generated into cache server. Web server would read data from cache server & display to user
 
 ### URI Click Analysis
-* Client have multiple websites to monitor.
- 
-
-
-####
+* Client - (An ecom company) have multiple websites/URLs to monitor. He wants to figure out live analysis of all his products.
+* Kafka will be streaming all the information obtained from webservers. 
+* Spark Streaming modules will be subscribed to kafka & processing live information coming from them.
+* Spark application should do analysis of product view information & send the analysis to webUI.
+* Saving click information in HIVE table for historical data analysis.
+#### 
+My role - Using structured spark streaming, doing analysis on live data. And, historical analysis using spark frames.
